@@ -1,0 +1,17 @@
+release/event_thread.o
+release/load_img_thread.o
+release/login_dialog.o
+release/main.o
+release/mainwindow.o
+release/sendimage.o
+release/start_calc_thread.o
+release/user_management_dialog.o
+release/xdma.o
+release/qrc_res.o
+release/moc_event_thread.o
+release/moc_load_img_thread.o
+release/moc_login_dialog.o
+release/moc_mainwindow.o
+release/moc_sendimage.o
+release/moc_start_calc_thread.o
+release/moc_user_management_dialog.o

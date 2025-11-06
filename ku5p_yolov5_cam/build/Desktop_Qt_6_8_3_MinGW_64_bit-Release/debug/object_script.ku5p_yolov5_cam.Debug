@@ -1,0 +1,17 @@
+debug/event_thread.o
+debug/load_img_thread.o
+debug/login_dialog.o
+debug/main.o
+debug/mainwindow.o
+debug/sendimage.o
+debug/start_calc_thread.o
+debug/user_management_dialog.o
+debug/xdma.o
+debug/qrc_res.o
+debug/moc_event_thread.o
+debug/moc_load_img_thread.o
+debug/moc_login_dialog.o
+debug/moc_mainwindow.o
+debug/moc_sendimage.o
+debug/moc_start_calc_thread.o
+debug/moc_user_management_dialog.o

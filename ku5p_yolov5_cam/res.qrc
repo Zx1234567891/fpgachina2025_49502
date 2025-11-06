@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/bg2.jpg</file>
+        <file>icon/codesandbox.svg</file>
+        <file>icon/film.svg</file>
+        <file>icon/folder.svg</file>
+        <file>icon/image.svg</file>
+        <file>icon/load.png</file>
+        <file>icon/loginbg.jpg</file>
+        <file>icon/pause-circle.svg</file>
+        <file>icon/play-circle.svg</file>
+        <file>icon/stop-circle.svg</file>
+        <file>icon/video.svg</file>
+        <file>icon/video-off.svg</file>
+        <file>icon/LOGO.png</file>
+        <file>icon/bg_login.jpg</file>
+    </qresource>
+</RCC>
